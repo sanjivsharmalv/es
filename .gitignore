@@ -1,0 +1,18 @@
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+
+# Ignore all plugins and themes by default
+wp-content/plugins/*
+wp-content/themes/*
+
+# BUT keep custom ones
+!wp-content/plugins/tickgdpr-*
+!wp-content/plugins/custom-*
+!wp-content/themes/blocksy-child
+!wp-content/themes/tickgdpr-*
+
+wp-config.php
+*.log
+.DS_Store
