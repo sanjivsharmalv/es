@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "styles": {
+    "elements": {
+      "h1": {
+        "typography": {
+          "fontSize": "50px",
+          "fontWeight": "700"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "40px",
+          "fontWeight": "700"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "25px",
+          "fontWeight": "600"
+        }
+      },
+      "h4": {
+        "typography": {
+          "fontSize": "20px",
+          "fontWeight": "600"
+        }
+      },
+      "h5": {
+        "typography": {
+          "fontSize": "15px",
+          "fontWeight": "600"
+        }
+      },
+      "h6": {
+        "typography": {
+          "fontSize": "20px",
+          "fontWeight": "600"
+        }
+      }
+    }
+  }
+}
